@@ -6,4 +6,4 @@
 
 MVVM - We chose this particular pattern because it fits perfectly here.
 
-In addition to it, we have an `Observable` that allows you to update data quickly and easily.
+In addition to it, we have an [`Observable`](https://github.com/htmlprogrammist/EmojiPicker/wiki/Observable) that allows you to update data quickly and easily.
