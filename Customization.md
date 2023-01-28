@@ -1,0 +1,1 @@
+In this article, you will learn how to set up an emoji picker
