@@ -2,6 +2,10 @@
 
 **EmojiPicker** is a customizable package implementing macOS-style emoji picker popover for your iOS/iPadOS apps
 
+## Customization
+
+If you want to get acquainted with customization of EmojiPicker, read [this article](https://github.com/htmlprogrammist/EmojiPicker/wiki/Customization)
+
 ## Architectural Pattern
 
 MVVM - We chose this particular pattern because it fits perfectly here.
